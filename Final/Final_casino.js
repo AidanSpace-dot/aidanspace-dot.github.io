@@ -62,5 +62,10 @@ function spinMashine() {
             //enable return button
             returnButton.disabled = false;
         }
+
+        //if number doesnt match
+        else {
+            casinoMessage.textContent = "Try Again!"
+        }
     }
 }
