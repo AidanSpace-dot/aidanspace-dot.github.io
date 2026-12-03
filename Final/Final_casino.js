@@ -10,7 +10,12 @@ let phoneNumber = localStorage.getItem("phoneNumber");
 let currentDigit = Number(localStorage.getItem("curentDigit"));
 
 //Get og number entered for that digit
-let targetDigit = Number(phoneNumber[currentDigit]);
+// Get original digit if phone number exists
+let targetDigit = -1;
+
+if (phoneNumber !== null) {
+    targetDigit = Number(phoneNumber[currentDigit]);
+}
 
 //Random number for slot machine
 let randomNumber = 0;
