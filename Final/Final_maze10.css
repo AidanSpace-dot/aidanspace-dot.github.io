@@ -50,6 +50,23 @@ h2 {
     box-sizing: border-box;
     list-style: none;
 }
+/* Maze statistics */
+
+.maze-stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.maze-stats p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+#spins {
+    color: gold;
+}
 
 /* Checkpoint boxes */
 
@@ -270,5 +287,12 @@ input:focus-visible {
 
     #question {
         font-size: 24px;
+    }
+    .maze-stats {
+        gap: 20px;
+    }
+    
+    .maze-stats p {
+        font-size: 16px;
     }
 }

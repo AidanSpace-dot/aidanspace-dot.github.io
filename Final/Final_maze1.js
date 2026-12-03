@@ -37,6 +37,17 @@ function checkAnswer() {
     // compare user answer to correct one
     else if (userAnswer === answers[currentQuestion]) {
         nextQuestion();
+
+        // Guard rewards
+        //check if question is guard question
+        if (currentQuestion == 2 || currentQuestion === 5){
+
+            //give user 5 spins
+            spins = spins + 5;
+
+            //display spin amount
+            
+        }
     }
 
     // wrong answer
@@ -128,7 +139,4 @@ function resetMaze() {
     answer.value = "";
 
 }
-
-
-
 
