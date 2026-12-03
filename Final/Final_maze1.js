@@ -61,6 +61,14 @@ function nextQuestion() {
         // Update checkpoint
         checkpointTitle.textContent = "checkpoint " + (currentQuestion + 1);
 
+        // red dot
+
+        //find next checkpoint
+        const nextCheckpoint = document.getElementById("checkpoint" + (currentQuestion + 1));
+
+        // move dot to next spot
+        nextCheckpoint.appendChild(player);
+
         // clear answers
         answer.value = "";
     }
@@ -71,5 +79,7 @@ function nextQuestion() {
         submitButton.disabled = true;
     }
 }
+
+
 
 
