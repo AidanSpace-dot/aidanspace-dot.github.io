@@ -37,7 +37,7 @@ function checkAnswer() {
 
     // compare user answer to correct one
     else if (userAnswer === answers[currentQuestion]) {
-        nextQuestion();
+        
 
         // Guard rewards
         //check if question is guard question
