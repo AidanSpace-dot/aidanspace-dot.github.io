@@ -23,3 +23,25 @@ const submitButton = document.getElementById("submit-answer");
 const checkpointTitle = document.getElementById("checkpoint-title");
 const strikeDisplay = document.getElementById("strikes");
 const player = document.querySelector(".player");
+
+// check answer 
+function checkAnswer() {
+    let userAnswer = Number(answer.value);
+
+    // check if user left imput box empty
+    // trim removes extra spaces from imput
+    if (answer.value.trim() === "") {
+        alert("Please enter an asnwer.");
+    }
+
+    // compare user answer to correct one
+    else if (userAnswer === answers[currentQuestion]) {
+    }
+
+    else {
+        alert("incorect!");
+    }
+       
+}
+
+submitButton.addEventListener("click",checkAnswer);
