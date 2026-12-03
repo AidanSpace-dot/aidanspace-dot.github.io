@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verification Casino - Phone Number Casino</title>
+    <link rel="stylesheet" href="Final_casino.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Phone Number Casino</h1>
+        <p>Secure Phone Number Verification System</p>
+    </header>
+
+    <main>
+
+        <section class="additional-spins">
+
+            <h2>Additional Spins</h2>
+
+            <p>1 coin = 10 spins</p>
+
+            <button type="button" id="exchange-coin">
+                Exchange Coin
+            </button>
+
+            <p>Watch a 10-second advertisement to earn 1 coin.</p>
+
+            <button type="button" id="watch-ad">
+                Watch Advertisement
+            </button>
+
+            <p id="ad-timer">
+                Time Remaining: 10 seconds
+            </p>
+
+        </section>
+
+        <section class="casino-section">
+
+            <h2>Verification Casino</h2>
+
+            <p>
+                Spin the slot machine until it matches
+                your verification digit.
+            </p>
+
+            <div class="casino-container">
+
+                <div class="casino-stats">
+
+                    <div class="stat">
+                        <h3>Target Digit</h3>
+                        <p id="target-digit">7</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>Spins</h3>
+                        <p id="spins">10</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>Coins</h3>
+                        <p id="coins">0</p>
+                    </div>
+
+                </div>
+
+                <div class="slot-machine">
+
+                    <div id="slot-number" aria-label="Slot machine result">
+                        0
+                    </div>
+
+                    <button type="button" id="spin-button">
+                        Spin
+                    </button>
+
+                    <p id="casino-message" aria-live="polite">
+                        Match your target digit to complete verification.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="return-section">
+
+            <button type="button" id="return-button" disabled>
+                Return to Phone Verification
+            </button>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

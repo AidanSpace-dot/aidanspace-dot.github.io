@@ -1,0 +1,237 @@
+
+body {
+    background-color: #1E293B;
+    color: white;
+    font-family: "Times New Roman", serif;
+}
+
+/* Page header */
+
+header {
+    text-align: center;
+}
+
+h1 {
+    color: gold;
+    margin-bottom: 5px;
+}
+
+header p {
+    margin-top: 0;
+}
+
+h2 {
+    color: gold;
+}
+
+h3 {
+    color: gold;
+}
+
+/* Casino heading */
+
+.casino-section {
+    text-align: center;
+    margin: 20px 15px;
+}
+
+/* Main casino container */
+
+.casino-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 2px solid gold;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+
+/* Target digit, spins and coins */
+
+.casino-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    text-align: center;
+}
+
+.stat h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.stat p {
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Slot machine */
+
+.slot-machine {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#slot-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 180px;
+    height: 180px;
+    margin: 20px auto;
+    background-color: #334155;
+    border: 4px solid gold;
+    border-radius: 12px;
+    font-size: 100px;
+    box-sizing: border-box;
+}
+
+/* Casino buttons */
+
+button {
+    background-color: gold;
+    color: black;
+    border: 2px solid black;
+    border-radius: 6px;
+    padding: 12px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+#spin-button {
+    width: 220px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#casino-message {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* Advertisement box */
+
+.additional-spins {
+    position: absolute;
+    top: 15px;
+    right: 150px;
+    width: 220px;
+    margin: 0;
+    padding: 12px;
+    background-color: #334155;
+    border: 2px solid gold;
+    border-radius: 8px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.additional-spins h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.additional-spins p {
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+#exchange-coin,
+#watch-ad {
+    width: 100%;
+    font-size: 14px;
+    padding: 8px;
+}
+
+#ad-timer {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* Return to phone verification */
+
+.return-section {
+    text-align: center;
+    margin: 20px 15px;
+}
+
+#return-button {
+    width: 300px;
+}
+
+/* Disabled buttons */
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Keyboard accessibility */
+
+button:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+
+/* Advertisement responsive positioning */
+
+@media screen and (max-width: 900px) {
+
+    .additional-spins {
+        position: static;
+        width: 180px;
+        margin: 10px 5px 10px auto;
+        padding: 8px;
+    }
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .casino-section {
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+
+    .casino-container {
+        padding: 15px;
+    }
+
+    .casino-stats {
+        gap: 8px;
+    }
+
+    .stat h3 {
+        font-size: 16px;
+    }
+
+    .stat p {
+        font-size: 24px;
+    }
+
+    #slot-number {
+        width: 140px;
+        height: 140px;
+        font-size: 80px;
+    }
+
+    #spin-button {
+        width: 180px;
+        font-size: 20px;
+    }
+
+    #casino-message {
+        font-size: 16px;
+    }
+
+    button {
+        font-size: 16px;
+    }
+}
