@@ -45,3 +45,26 @@ function checkAnswer() {
 }
 
 submitButton.addEventListener("click",checkAnswer);
+
+// move to next question
+function nextQuestion() {
+    
+    // check if there is more questions
+    if (currentQuestion < questions.length) {
+        question.textContent = questions[currentQuestion];
+
+        // Update checkpoint
+        checkpointTitle.textContent = "checkpoint " + (currentQuestion + 1);
+
+        // clear answers
+        answer.value = "";
+    }
+
+    // all answers done
+    else {
+        alert("Maze Complete");
+        submitButton.disabled = true;
+    }
+}
+
+
