@@ -39,6 +39,7 @@ function checkAnswer() {
         nextQuestion();
     }
 
+    // wrong answer
     else {
         alert("incorect!");
 
@@ -49,6 +50,12 @@ function checkAnswer() {
 
         //update strike counter
         strikeDisplay.textContent = "Strikes: " + strike + " / 3";
+
+        //check if user reach 3 strikes
+        if (strike === 3) {
+            alert("You reached max strikes :( You must restart the mase.");
+            resetMaze();
+        }
 
     }
        
