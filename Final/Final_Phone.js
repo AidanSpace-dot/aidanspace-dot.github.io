@@ -10,7 +10,7 @@ let savedPhoneNumber = localStorage.getItem("phoneNumber");
 const submitButton = document.getElementById("submit-phone");
 
 //save number
-function savedPhoneNumber(event){
+function savedPhoneNumber(event) {
 
     //reset number string
     phoneNumber = "";
@@ -22,8 +22,8 @@ function savedPhoneNumber(event){
         let digit = document.getElementById("digit" + i).value;
 
         //make sure box only has 1 number
-        let (digit === "" || isNaN(Number(digit)) || digit.trim() === "") {
-            event.preventdefault();
+        if (digit === "" || isNaN(Number(digit)) || digit.trim() === "") {
+            event.preventDefault();
             return;
         }
 
@@ -41,10 +41,10 @@ function savedPhoneNumber(event){
 for (let i =1; i <= 10; i++) {
 
     //get varification button
-    let verifyButton = document.getElementById("verify + i");
+    let verifyButton = document.getElementById("verify" + i);
 
     //save number before going to maze
-    verifyButton.form.addEventListener("submit", savedPhoneNumber);
+    verifyButton.form.addEventListener("submit", savePhoneNumber);
 }
 
 //restore number when returning from casino
