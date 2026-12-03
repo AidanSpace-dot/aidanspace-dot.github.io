@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Maze 8 - Phone Number Casino</title>
+    <link rel="stylesheet" href="Final_maze8.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Phone Number Casino</h1>
+        <p>Secure Phone Number Verification System</p>
+    </header>
+
+    <main>
+
+        <section class="maze-section">
+
+            <h2>Math Maze 8</h2>
+
+            <p id="strikes">Strikes: 0 / 3</p>
+
+            <ol class="maze" aria-label="Math maze checkpoints">
+
+                <li class="checkpoint" id="checkpoint1" aria-current="step">
+                    <span class="player"></span>
+                    1
+                </li>
+
+                <li class="checkpoint" id="checkpoint2">
+                    2
+                </li>
+
+                <li class="checkpoint guard" id="checkpoint3">
+                    3
+                    <span class="guard-label">Guard</span>
+                </li>
+
+                <li class="checkpoint" id="checkpoint4">
+                    4
+                </li>
+
+                <li class="checkpoint" id="checkpoint5">
+                    5
+                </li>
+
+                <li class="checkpoint guard" id="checkpoint6">
+                    6
+                    <span class="guard-label">Guard</span>
+                </li>
+
+            </ol>
+
+        </section>
+
+        <section class="question-container">
+
+            <h2 id="checkpoint-title">Checkpoint 1</h2>
+
+            <p id="question">2x - 1 = 0</p>
+
+            <label for="answer">Your answer</label>
+
+            <input type="text" id="answer" placeholder="Your answer">
+
+            <button type="button" id="submit-answer">
+                Submit
+            </button>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
