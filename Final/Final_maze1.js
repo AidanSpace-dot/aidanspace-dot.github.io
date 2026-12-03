@@ -36,6 +36,7 @@ function checkAnswer() {
 
     // compare user answer to correct one
     else if (userAnswer === answers[currentQuestion]) {
+        nextQuestion();
     }
 
     else {
@@ -48,10 +49,14 @@ submitButton.addEventListener("click",checkAnswer);
 
 // move to next question
 function nextQuestion() {
+
+    // increase curent question
+    currentQuestion++;
     
     // check if there is more questions
     if (currentQuestion < questions.length) {
         question.textContent = questions[currentQuestion];
+        
 
         // Update checkpoint
         checkpointTitle.textContent = "checkpoint " + (currentQuestion + 1);
