@@ -115,9 +115,16 @@ function resetMaze() {
     //reset strike counter
     strikeDisplay.textContent = "Strikes: 0 / 3";
 
+    // red dot
 
-    
-    
+    //first checkpoint
+    const firstCheckpoint = document.getElementById("chekcpoint1");
+
+    //move red dot 
+    firstCheckpoint.appendChild(player);
+
+    //clear answer box
+    answer.value = "";
 
 }
 
