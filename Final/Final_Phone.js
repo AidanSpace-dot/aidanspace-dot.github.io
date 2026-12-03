@@ -9,3 +9,10 @@ let savedPhoneNumber = localStorage.getItem("phoneNumber");
 //submit button
 const submitButton = document.getElementById("submit-phone");
 
+//save number
+function savedPhoneNumber(event){
+
+    //reset number string
+    phoneNumber = "";
+
+}
