@@ -49,5 +49,8 @@ function spinMashine() {
 
         //remove spins
         spins--;
+
+        //update spin counter 
+        spinDisplay.textContent = spins;
     }
 }
