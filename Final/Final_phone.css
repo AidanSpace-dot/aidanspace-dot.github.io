@@ -148,4 +148,9 @@ input:focus-visible {
         font-size: 18px;
         padding: 12px 25px;
     }
+
+    .digit form {
+        width: 100%;
+        margin: 0;
+    }
 }
