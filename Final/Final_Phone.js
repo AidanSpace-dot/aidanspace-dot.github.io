@@ -34,6 +34,8 @@ function savePhoneNumber(event) {
 
     //save number for casnino
     localStorage.setItem("phoneNumber", phoneNumber);
+    alert("Phone number saved: " + phoneNumber);
+
 
 }
 
