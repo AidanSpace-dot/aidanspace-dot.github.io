@@ -109,6 +109,13 @@ function resetMaze() {
     //display quesion 1
     question.textContent = questions[currentQuestion];
 
+    //reset checkpoint counter
+    strikeDisplay.textContent = "Checkpoint 1";
+
+    //reset strike counter
+    strikeDisplay.textContent = "Strikes: 0 / 3";
+
+
     
     
 
