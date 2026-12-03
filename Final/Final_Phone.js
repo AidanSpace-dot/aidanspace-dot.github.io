@@ -27,6 +27,12 @@ function savedPhoneNumber(event){
             return;
         }
 
+        //add digit to number
+        phoneNumber = phoneNumber + digit;
+
     }
+
+    //save number for casnino
+    localStorage.setItem("phoneNumber", phoneNumber);
 
 }
