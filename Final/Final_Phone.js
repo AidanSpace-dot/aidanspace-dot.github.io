@@ -50,7 +50,7 @@ for (let i =1; i <= 10; i++) {
 }
 
 //restore number when returning from casino
-if (savedPhoneNumber !== null) {
+if (savedPhoneNumber !== Null) {
 
     //fill all digit
     for ( let i = 1; i <= 10; i++) {
