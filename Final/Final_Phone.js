@@ -36,3 +36,13 @@ function savedPhoneNumber(event){
     localStorage.setItem("phoneNumber", phoneNumber);
 
 }
+
+//conect all verifications
+for (let i =1; i <= 10; i++) {
+
+    //get varification button
+    let verifyButton = document.getElementById("verify + i");
+
+    //save number before going to maze
+    verifyButton.form.addEventListener("submit", savedPhoneNumber);
+}
