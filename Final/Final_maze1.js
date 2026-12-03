@@ -115,7 +115,8 @@ function nextQuestion() {
         //save what digit is being verified
         localStorage.setItem("curentDigit", 0);
 
-    
+        //go to casino
+        window.location.href = "Final_casino.html";
     }
 }
 
