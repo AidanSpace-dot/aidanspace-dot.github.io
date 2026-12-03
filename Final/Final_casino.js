@@ -58,6 +58,9 @@ function spinMashine() {
 
             //display verification message
             casinoMessage.textContent = "Digit Verified";
+
+            //enable return button
+            returnButton.disabled = false;
         }
     }
 }
