@@ -23,6 +23,7 @@ const submitButton = document.getElementById("submit-answer");
 const checkpointTitle = document.getElementById("checkpoint-title");
 const strikeDisplay = document.getElementById("strikes");
 const player = document.querySelector(".player");
+const spinDisplay = document.getElementById("spins");
 
 // check answer 
 function checkAnswer() {
