@@ -1,5 +1,10 @@
 <script src="final_mase1.js"></script>
 
+// variables
+let currentQuestion = 0;
+let strike = 0;
+let spins = 0;
+
 // Math Questions
 
 const questions = [
