@@ -6,16 +6,16 @@ let spins = 0;
 // Math Questions
 
 const questions = [
-    "-4 * 3 = ?",
-    "-20 / 5 = ?",
-    "-6 * -4 = ?",
-    "5 * -3 = ?",
-    "-18 / -3 = ?",
-    "-4 * 5 + 6 = ?",
+    "-3 * 4 = ?",
+    "-24 / 6 = ?",
+    "-5 * -6 = ?",
+    "7 * -2 = ?",
+    "-32 / -4 = ?",
+    "-3 * 6 + 8 = ?",
 
 ];
 
-const answers = [-12, -4, 24, -15, 6, -14];
+const answers = [-12, -4, 30, -14, 8, -10];
 
 // HTML Elemnets 
 const question = document.getElementById("question");
@@ -114,7 +114,7 @@ function nextQuestion() {
         localStorage.setItem("spins", spins);
 
         //save what digit is being verified
-        localStorage.setItem("curentDigit", 4);
+        localStorage.setItem("curentDigit", 5);
 
         //go to casino
         window.location.href = "Final_casino.html";
