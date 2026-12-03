@@ -46,3 +46,13 @@ for (let i =1; i <= 10; i++) {
     //save number before going to maze
     verifyButton.form.addEventListener("submit", savedPhoneNumber);
 }
+
+//restore number when returning from casino
+if (savedPhoneNumber !== null) {
+
+    //fill all digit
+    for ( let i = 1; i <= 10; i++) {
+        document.getElementById("digit" + i).value = savedPhoneNumber[i -1];
+
+    }
+}
