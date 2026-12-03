@@ -49,6 +49,7 @@ function checkAnswer() {
             //updtae count on screen
             spinDisplay.textContent = "Spins: " + spins;
         }
+            nextQuestion();
     }
 
     // wrong answer
@@ -66,6 +67,7 @@ function checkAnswer() {
         if (strike === 3) {
             alert("You reached max strikes :( You must restart the mase.");
             resetMaze();
+
         }
 
         else {
@@ -127,6 +129,7 @@ function resetMaze() {
 
     //reset strike counter
     strikeDisplay.textContent = "Strikes: 0 / 3";
+    spinDisplay.textContent = "spins: 0";
 
     // red dot
 
