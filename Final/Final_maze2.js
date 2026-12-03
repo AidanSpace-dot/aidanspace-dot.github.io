@@ -6,15 +6,15 @@ let spins = 0;
 // Math Questions
 
 const questions = [
-    "8 + 7 = ?",
-    "17 - 7 = ?",
-    "24 + 18 = ?",
-    "13 + 7 = ?",
-    "25 + 5 = ?",
-    "6 + 43 = ?",
+    "4 * 3 = ?",
+    "20 / 5 = ?",
+    "12 * 2 = ?",
+    "1 * 7 = ?",
+    "5 * 5 = ?",
+    "36 / 6 = ?",
 ];
 
-const answers = [15, 10, 42, 20, 30, 49];
+const answers = [12, 4, 24, 7, 25, 6];
 
 // HTML Elemnets 
 const question = document.getElementById("question");
