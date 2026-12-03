@@ -25,7 +25,7 @@ const returnButton = document.getElementById("return-button");
 
 
 //display target digit
-targetDigit.textContent = targetDigit;
+targetDisplay.textContent = targetDigit;
 
 //display spins earned from maze
 spinDisplay.textContent = spins;
@@ -67,8 +67,8 @@ function spinMashine() {
         else {
             casinoMessage.textContent = "Try Again!"
         }
-
-        //spin when user click
-        spinButton.addEventListener("click", spinMashine);
     }
 }
+  //spin when user click
+  spinButton.addEventListener("click", spinMashine);
+  
