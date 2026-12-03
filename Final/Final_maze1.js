@@ -41,6 +41,15 @@ function checkAnswer() {
 
     else {
         alert("incorect!");
+
+        // stike counter
+
+        // increase strike count
+        strike++;
+
+        //update strike counter
+        strikeDisplay.textContent = "Strikes: " + strike + " / 3";
+
     }
        
 }
