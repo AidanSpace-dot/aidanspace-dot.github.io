@@ -1,5 +1,3 @@
-<script src="final_mase1.js"></script>
-
 // variables
 let currentQuestion = 0;
 let strike = 0;
@@ -16,4 +14,12 @@ const questions = [
     "6 + 43 = ?",
 ];
 
-const answers = [15, 8, 35, 20, 30, 49];
+const answers = [15, 10, 42, 20, 30, 49];
+
+// HTML Elemnets 
+const question = document.getElementById("question");
+const answer = document.getElementById("answer");
+const submitButton = document.getElementById("submit-answer");
+const checkpointTitle = document.getElementById("checkpoint-title");
+const strikeDisplay = document.getElementById("strikes");
+const player = document.querySelector(".player");
