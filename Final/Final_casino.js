@@ -22,3 +22,11 @@ const slotNmber = document.getElementById("slot-number");
 const spinButton = document.getElementById("spin-button");
 const casinoMessage = document.getElementById("casino-message");
 const returnButton = document.getElementById("return-button");
+
+
+//display target digit
+targetDigit.textContent = targetDigit;
+
+//display spins earned from maze
+spinDisplay.textContent = spins;
+
