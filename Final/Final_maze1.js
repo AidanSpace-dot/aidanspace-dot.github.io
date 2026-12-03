@@ -45,8 +45,11 @@ function checkAnswer() {
             //give user 5 spins
             spins = spins + 5;
 
-            //display spin amount
-            
+            //Increase spins
+            spins = spins + 5;
+
+            //updtae count on screen
+            spinDisplay.textContent = "Spins: " + spins;
         }
     }
 
