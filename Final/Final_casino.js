@@ -43,5 +43,11 @@ function spinMashine() {
         if (spins === 1) {
             randomNumber = targetDigit;
         }
+
+        //display random number
+        slotNmber.textContent = randomNumber;
+
+        //remove spins
+        spins--;
     }
 }
