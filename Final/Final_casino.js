@@ -30,3 +30,18 @@ targetDigit.textContent = targetDigit;
 //display spins earned from maze
 spinDisplay.textContent = spins;
 
+//slot mashine
+function spinMashine() {
+
+    //check is user has spins
+    if (spins > 0) {
+
+        //Gen a random number 1-10
+        randomNumber = Math.floor(Math.random() * 10);
+
+        //gen match on last spin
+        if (spins === 1) {
+            randomNumber = targetDigit;
+        }
+    }
+}
