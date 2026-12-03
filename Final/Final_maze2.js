@@ -34,7 +34,7 @@ const spinDisplay = document.getElementById("spins");
 
 // check answer 
 function checkAnswer() {
-    let userAnswer = Number(answer.value);
+    let userAnswer = Number(answer.value.trim);
 
     // check if user left imput box empty
     // trim removes extra spaces from imput
@@ -43,7 +43,7 @@ function checkAnswer() {
     }
 
     // compare user answer to correct one
-    else if (userAnswer === answers[currentQuestion]) {
+    else if (userAnswer === answers[currentQuestion].includes(userAnswer)) {
         
 
         // Guard rewards
