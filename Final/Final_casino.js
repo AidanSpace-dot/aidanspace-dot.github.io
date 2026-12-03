@@ -14,3 +14,11 @@ let targetDigit = Number(phoneNumber[currentDigit]);
 
 //Random number for slot machine
 let randomNumber = 0;
+
+//Html elements
+const targetDisplay = document.getElementById("target-digit");
+const spinDisplay = document.getElementById("spins");
+const slotNmber = document.getElementById("slot-number");
+const spinButton = document.getElementById("spin-button");
+const casinoMessage = document.getElementById("casino-message");
+const returnButton = document.getElementById("return-button");
