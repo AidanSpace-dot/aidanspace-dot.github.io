@@ -40,6 +40,7 @@ function checkAnswer() {
     }
 
     // wrong answer
+    else{ 
     
      // stike counter
 
@@ -57,8 +58,8 @@ function checkAnswer() {
 
         else {
             alert("incorect!");
-    }
-       
+        }
+    }  
 }
 
 submitButton.addEventListener("click",checkAnswer);
