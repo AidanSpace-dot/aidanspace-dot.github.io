@@ -67,5 +67,8 @@ function spinMashine() {
         else {
             casinoMessage.textContent = "Try Again!"
         }
+
+        //spin when user click
+        spinButton.addEventListener("click", spinMashine);
     }
 }
