@@ -107,8 +107,15 @@ function nextQuestion() {
 
     // all answers done
     else {
-        alert("Maze Complete");
-        submitButton.disabled = true;
+        
+        //save spins for casino
+        // googled ways to store the spins so they stay
+        localStorage.setItem("spins", spins);
+
+        //save what digit is being verified
+        localStorage.setItem("curentDigit", 0);
+
+    
     }
 }
 
