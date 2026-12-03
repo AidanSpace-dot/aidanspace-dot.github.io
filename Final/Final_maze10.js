@@ -6,16 +6,16 @@ let spins = 0;
 // Math Questions
 
 const questions = [
-    "2x + 4 = 10",
-    "x - 5 = 3",
-    "5x - 4 = 16",
-    "3x = 21",
-    "x + 7 = 12",
-    "4x + 8 = 32",
+   "2x + 3 = 11",
+    "x + 6 = 15",
+    "3x - 5 = 16",
+    "4x = 20",
+    "x - 8 = 2",
+    "6x + 4 = 28",
 
 ];
 
-const answers = [3, 8, 4, 7, 5, 6];
+const answers = [4, 9, 7, 5, 10, 4];
 
 // HTML Elemnets 
 const question = document.getElementById("question");
