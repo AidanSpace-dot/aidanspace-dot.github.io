@@ -40,10 +40,8 @@ function checkAnswer() {
     }
 
     // wrong answer
-    else {
-        alert("incorect!");
-
-        // stike counter
+    
+     // stike counter
 
         // increase strike count
         strike++;
@@ -57,6 +55,8 @@ function checkAnswer() {
             resetMaze();
         }
 
+        else {
+            alert("incorect!");
     }
        
 }
@@ -94,6 +94,23 @@ function nextQuestion() {
         alert("Maze Complete");
         submitButton.disabled = true;
     }
+}
+
+
+// reset function
+function resetMaze() {
+
+    //reset maze variables
+    currentQuestion = 0;
+    strike = 0;
+    spins = 0;
+
+    //display quesion 1
+    question.textContent = questions[currentQuestion];
+
+    
+    
+
 }
 
 
