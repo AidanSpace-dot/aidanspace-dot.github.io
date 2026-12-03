@@ -52,5 +52,12 @@ function spinMashine() {
 
         //update spin counter 
         spinDisplay.textContent = spins;
+
+        //check if number is traget
+        if (randomNumber === targetDigit) {
+
+            //display verification message
+            casinoMessage.textContent = "Digit Verified";
+        }
     }
 }
