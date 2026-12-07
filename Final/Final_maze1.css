@@ -298,3 +298,30 @@ input:focus-visible {
 
     
 }
+
+/* popup */
+
+.popup {
+    display: none;
+    background-color: #334155;
+    color: white;
+    border: 2px solid gold;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 350px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.popup h3 {
+    color: gold;
+}
+
+.popup button {
+    background-color: gold;
+    color: black;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
