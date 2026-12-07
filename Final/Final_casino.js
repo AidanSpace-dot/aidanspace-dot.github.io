@@ -40,7 +40,8 @@ let randomNumber = 0;
 //Html elements
 const targetDisplay = document.getElementById("target-digit");
 const spinDisplay = document.getElementById("spins");
-const slotNmber = document.getElementById("slot-number");
+const groupDisplay = document.getElementById("verification-group");
+const slot4 = document.getElementById("slot4");
 const spinButton = document.getElementById("spin-button");
 const casinoMessage = document.getElementById("casino-message");
 const returnButton = document.getElementById("return-button");
