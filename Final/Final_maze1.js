@@ -24,6 +24,10 @@ const checkpointTitle = document.getElementById("checkpoint-title");
 const strikeDisplay = document.getElementById("strikes");
 const player = document.querySelector(".player");
 const spinDisplay = document.getElementById("spins");
+const popup = document.getElementById("maze-popup");
+const popupTitle = document.getElementById("popup-title");
+const popupMessage = document.getElementById("popup-message");
+const continueButton = document.getElementById("continue-button");
 
 // check answer 
 function checkAnswer() {
