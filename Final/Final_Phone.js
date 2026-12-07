@@ -9,6 +9,14 @@ let savedPhoneNumber = localStorage.getItem("phoneNumber");
 //submit button
 const submitButton = document.getElementById("submit-phone");
 
+//popup elements
+const popup = document.getElementById("phone-popup");
+const popupMessage = document.getElementById("popup-message");
+const continueButton = document.getElementById("continue-button");
+
+//store selected form
+let selectedForm;
+
 //save number
 function savePhoneNumber(event) {
 
