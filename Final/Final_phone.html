@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Phone Number Verification</title>
     <link rel="stylesheet" href="Final_phone.css">
-    <script src="Final_Phone.js" defer></script>
+    <script src="Final_phone.js" defer></script>
 </head>
 
 <body>
@@ -46,8 +46,12 @@
                     </div>
 
                     <form action="Final_maze1.html">
+
                         <button type="submit" id="verify1"
-                            aria-label="Verify area code">Verify</button>
+                            aria-label="Verify area code">
+                            Verify
+                        </button>
+
                     </form>
 
                 </div>
@@ -74,8 +78,12 @@
                     </div>
 
                     <form action="Final_maze2.html">
+
                         <button type="submit" id="verify2"
-                            aria-label="Verify prefix">Verify</button>
+                            aria-label="Verify prefix">
+                            Verify
+                        </button>
+
                     </form>
 
                 </div>
@@ -105,17 +113,43 @@
                     </div>
 
                     <form action="Final_maze3.html">
+
                         <button type="submit" id="verify3"
-                            aria-label="Verify line number">Verify</button>
+                            aria-label="Verify line number">
+                            Verify
+                        </button>
+
                     </form>
 
                 </div>
 
             </div>
 
+            <!-- Submit phone number -->
+
             <button type="button" id="submit-phone" class="submit-button">
                 Submit Phone Number
             </button>
+
+            <!-- Phone number confirmation popup -->
+
+            <div id="phone-popup" style="display: none;"
+                role="dialog" aria-labelledby="popup-title"
+                aria-describedby="popup-message">
+
+                <div class="popup-content">
+
+                    <h2 id="popup-title">Phone Number Confirmation</h2>
+
+                    <p id="popup-message"></p>
+
+                    <button type="button" id="continue-button">
+                        Continue
+                    </button>
+
+                </div>
+
+            </div>
 
         </section>
 
