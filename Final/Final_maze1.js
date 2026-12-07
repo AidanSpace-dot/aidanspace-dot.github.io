@@ -46,7 +46,7 @@ function checkAnswer() {
     // check if user left imput box empty
     // trim removes extra spaces from imput
     if (answer.value.trim() === "") {
-        alert("Please enter an asnwer.");
+        showPopup("Missing Answer", "Please enter an answer.");
     }
 
     // compare user answer to correct one
