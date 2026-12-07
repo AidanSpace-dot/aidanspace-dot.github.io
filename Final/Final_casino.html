@@ -44,9 +44,13 @@
 
             <h2>Verification Casino</h2>
 
+            <p id="verification-group">
+                Verifying: Area Code
+            </p>
+
             <p>
                 Spin the slot machine until it matches
-                your verification digit.
+                your verification number.
             </p>
 
             <div class="casino-container">
@@ -54,8 +58,8 @@
                 <div class="casino-stats">
 
                     <div class="stat">
-                        <h3>Target Digit</h3>
-                        <p id="target-digit">-</p>
+                        <h3>Target Number</h3>
+                        <p id="target-digit">303</p>
                     </div>
 
                     <div class="stat">
@@ -72,8 +76,17 @@
 
                 <div class="slot-machine">
 
-                    <div id="slot-number" aria-label="Slot machine result">
-                        0
+                    <div class="slot-container"
+                        role="group" aria-label="Slot machine result">
+
+                        <div class="slot" id="slot1">0</div>
+
+                        <div class="slot" id="slot2">0</div>
+
+                        <div class="slot" id="slot3">0</div>
+
+                        <div class="slot" id="slot4">0</div>
+
                     </div>
 
                     <button type="button" id="spin-button">
@@ -81,7 +94,7 @@
                     </button>
 
                     <p id="casino-message" aria-live="polite">
-                        Match your target digit to complete verification.
+                        Match your target number to complete verification.
                     </p>
 
                 </div>
