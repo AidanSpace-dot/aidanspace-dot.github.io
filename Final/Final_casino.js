@@ -6,9 +6,6 @@ let spins = Number(localStorage.getItem("spins"));
 //Get original phone number
 let phoneNumber = localStorage.getItem("phoneNumber");
 
-//Get digit thats being verified
-let currentDigit = Number(localStorage.getItem("curentDigit"));
-
 //Get group thats being verified
 let currentGroup = Number(localStorage.getItem("currentGroup"));
 
