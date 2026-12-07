@@ -24,7 +24,7 @@ function savePhoneNumber(event) {
     phoneNumber = "";
 
     //go through all digits
-    for (let i = 1; i <= 3; i++){
+    for (let i = 1; i <= 10; i++){
 
         //get each digit
         let digit = document.getElementById("digit" + i).value;
@@ -70,8 +70,16 @@ for (let i =1; i <= 3; i++) {
 if (savedPhoneNumber !== null) {
 
     //fill all digit
-    for ( let i = 1; i <= 3; i++) {
+    for ( let i = 1; i <= 10; i++) {
         document.getElementById("digit" + i).value = savedPhoneNumber[i -1];
 
     }
 }
+
+//continue to maze
+continueButton.addEventListener("click", function() {
+
+    popup.style.display = "none";
+    selectedForm.submit();
+
+});
