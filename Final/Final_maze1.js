@@ -37,6 +37,13 @@ function showPopup(title, message) {
     popup.style.display = "block";
     submitButton.disabled = true;
 }
+// close popup
+continueButton.addEventListener("click", function() {
+
+    popup.style.display = "none";
+    submitButton.disabled = false;
+
+});
 
 
 // check answer 
@@ -85,7 +92,7 @@ function checkAnswer() {
         }
 
         else {
-            alert("incorect!");
+            showPopup("Incorrect Answer", "Incorrect! Try again.");
             answer.value = "";
         }
     }  
