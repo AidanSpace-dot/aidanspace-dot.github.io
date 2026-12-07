@@ -29,6 +29,16 @@ const popupTitle = document.getElementById("popup-title");
 const popupMessage = document.getElementById("popup-message");
 const continueButton = document.getElementById("continue-button");
 
+// display popup
+function showPopup(title, message) {
+
+    popupTitle.textContent = title;
+    popupMessage.textContent = message;
+    popup.style.display = "block";
+    submitButton.disabled = true;
+}
+
+
 // check answer 
 function checkAnswer() {
     let userAnswer = Number(answer.value);
