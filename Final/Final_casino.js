@@ -9,13 +9,33 @@ let phoneNumber = localStorage.getItem("phoneNumber");
 //Get digit thats being verified
 let currentDigit = Number(localStorage.getItem("curentDigit"));
 
-//Get og number entered for that digit
-// Get original digit if phone number exists
-let targetDigit = -1;
+//Get group thats being verified
+let currentGroup = Number(localStorage.getItem("currentGroup"));
 
-if (phoneNumber !== null) {
-    targetDigit = Number(phoneNumber[currentDigit]);
+//Get original numbers for the group
+let targetNumber = "";
+
+//Check which group is being verified
+if (phoneNumber !== null && phoneNumber.length === 10) {
+
+    //Area code
+    if (currentGroup === 1) {
+        targetNumber = phoneNumber.substring(0, 3);
+    }
+
+    //Prefix
+    else if (currentGroup === 2) {
+        targetNumber = phoneNumber.substring(3, 6);
+    }
+
+    //Line number
+    else if (currentGroup === 3) {
+        targetNumber = phoneNumber.substring(6, 10);
+    }
 }
+
+//Keep track of locked digits
+let lockedDigits = [false, false, false, false];
 
 //Random number for slot machine
 let randomNumber = 0;
