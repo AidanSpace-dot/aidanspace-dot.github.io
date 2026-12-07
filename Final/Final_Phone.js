@@ -24,7 +24,7 @@ function savePhoneNumber(event) {
     phoneNumber = "";
 
     //go through all digits
-    for (let i = 1; i <= 10; i++){
+    for (let i = 1; i <= 3; i++){
 
         //get each digit
         let digit = document.getElementById("digit" + i).value;
@@ -40,9 +40,18 @@ function savePhoneNumber(event) {
 
     }
 
-    //save number for casnino
-    localStorage.setItem("phoneNumber", phoneNumber);
-    alert("Phone number saved: " + phoneNumber);
+        //save number for casnino
+        localStorage.setItem("phoneNumber", phoneNumber);
+
+        //stop page from going to maze
+        event.preventDefault();
+
+        //save selected form
+        selectedForm = event.currentTarget;
+
+        //display popup
+        popupMessage.textContent = "Phone number saved: " + phoneNumber;
+        popup.style.display = "block";
 
 
 }
@@ -61,7 +70,7 @@ for (let i =1; i <= 3; i++) {
 if (savedPhoneNumber !== null) {
 
     //fill all digit
-    for ( let i = 1; i <= 10; i++) {
+    for ( let i = 1; i <= 3; i++) {
         document.getElementById("digit" + i).value = savedPhoneNumber[i -1];
 
     }
