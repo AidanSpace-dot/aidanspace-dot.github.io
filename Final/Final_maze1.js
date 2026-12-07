@@ -86,7 +86,7 @@ function checkAnswer() {
 
         //check if user reach 3 strikes
         if (strike === 3) {
-            alert("You reached max strikes :( You must restart the mase.");
+            showPopup("You reached max strikes :( You must restart the mase.");
             resetMaze();
 
         }
