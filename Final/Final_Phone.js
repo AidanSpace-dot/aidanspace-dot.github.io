@@ -119,3 +119,5 @@ if (verifiedCount === 3) {
 
 else {
     submitButton.disabled = true;
+}
+
