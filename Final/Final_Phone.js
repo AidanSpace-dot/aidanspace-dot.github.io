@@ -91,3 +91,24 @@ continueButton.addEventListener("click", function() {
     selectedForm.submit();
 
 });
+
+// check all verify groups
+for (let i = 1; i <= 3; i++) {
+
+    let verifyButton = document.getElementById("verify" + i);
+
+    if (localStorage.getItem("verified" + i) === "true") {
+
+        //turn button green
+        verifyButton.classList.add("verified");
+
+        //change button text
+        verifyButton.textContent = "Verified";
+
+        //lock verified button
+        verifyButton.disabled = true;
+
+        //increase verified count
+        verifiedCount++;
+    }
+}
