@@ -137,7 +137,7 @@ function nextQuestion() {
         localStorage.setItem("currentGroup", 1);
 
         //go to casino
-        window.location.href = "Final_casino.html";
+        window.location.href = "Final_casino.html#1";
     }
 }
 

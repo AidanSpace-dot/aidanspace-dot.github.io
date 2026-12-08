@@ -63,7 +63,15 @@ for (let i =1; i <= 3; i++) {
     let verifyButton = document.getElementById("verify" + i);
 
     //save number before going to maze
-    verifyButton.form.addEventListener("submit", savePhoneNumber);
+    verifyButton.form.addEventListener("submit", function(event) {
+
+        //save selected verification group
+        localStorage.setItem("currentGroup", i);
+    
+        //save phone number
+        savePhoneNumber(event);
+    
+    });
 }
 
 //restore number when returning from casino

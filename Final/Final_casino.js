@@ -7,7 +7,7 @@ let spins = Number(localStorage.getItem("spins"));
 let phoneNumber = localStorage.getItem("phoneNumber");
 
 //Get group thats being verified
-let currentGroup = Number(localStorage.getItem("currentGroup"));
+let currentGroup = Number(window.location.hash.substring(1));
 
 //Get original numbers for the group
 let targetNumber = "";

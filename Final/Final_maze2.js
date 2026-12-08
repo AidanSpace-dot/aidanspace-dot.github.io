@@ -123,7 +123,7 @@ function nextQuestion() {
         localStorage.setItem("currentGroup", 2);
 
         //go to casino
-        window.location.href = "Final_casino.html";
+        window.location.href = "Final_casino.html#2";
     }
 }
 
