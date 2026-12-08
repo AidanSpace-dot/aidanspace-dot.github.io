@@ -112,3 +112,10 @@ for (let i = 1; i <= 3; i++) {
         verifiedCount++;
     }
 }
+//check if all groups are verified
+if (verifiedCount === 3) {
+    submitButton.disabled = false;
+}
+
+else {
+    submitButton.disabled = true;
