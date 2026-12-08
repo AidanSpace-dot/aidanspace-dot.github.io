@@ -47,8 +47,26 @@ const casinoMessage = document.getElementById("casino-message");
 const returnButton = document.getElementById("return-button");
 
 
-//display target digit
-targetDisplay.textContent = targetDigit;
+//display target number
+targetDisplay.textContent = targetNumber;
+
+//display area code
+if (currentGroup === 1) {
+    groupDisplay.textContent = "Verifying: Area Code";
+    slot4.style.display = "none";
+}
+
+//display prefix
+else if (currentGroup === 2) {
+    groupDisplay.textContent = "Verifying: Prefix";
+    slot4.style.display = "none";
+}
+
+//display line number
+else if (currentGroup === 3) {
+    groupDisplay.textContent = "Verifying: Line Number";
+    slot4.style.display = "flex";
+}
 
 //display spins earned from maze
 spinDisplay.textContent = spins;
