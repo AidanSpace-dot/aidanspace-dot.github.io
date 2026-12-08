@@ -33,4 +33,6 @@ function restartVerification() {
     window.location.href = "Final_index.html";
 }
 
+//restart when user clicks button
+restartButton.addEventListener("click", restartVerification);
 
