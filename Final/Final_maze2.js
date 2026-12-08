@@ -120,7 +120,7 @@ function nextQuestion() {
         localStorage.setItem("spins", spins);
 
         //save what digit is being verified
-        localStorage.setItem("curentDigit", 2);
+        localStorage.setItem("curentGroup", 2);
 
         //go to casino
         window.location.href = "Final_casino.html";
