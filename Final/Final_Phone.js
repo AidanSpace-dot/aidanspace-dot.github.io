@@ -103,6 +103,7 @@ continueButton.addEventListener("click", function() {
     selectedForm.submit();
 
 });
+
 let verifiedCount = 0;
 // check all verify groups
 for (let i = 1; i <= 3; i++) {
@@ -132,4 +133,17 @@ if (verifiedCount === 3) {
 else {
     submitButton.disabled = true;
 }
+
+//submit verified phone number
+function submitPhoneNumber() {
+
+    if (verifiedCount === 3) {
+        window.location.href = "Final_verified.html";
+    }
+}
+
+//submit when user clicks button
+submitButton.addEventListener("click", submitPhoneNumber);
+
+
 
