@@ -101,5 +101,44 @@ function spinMashine() {
            //check if digit matches
            if (randomNumber === Number(targetNumber[i])) {
 
+               //lock digit
+               lockedDigits[i] = true;
+
+               //turn slot green
+               slot.classList.add("locked");
+           }
+       }
+       //count locked digits
+       if (lockedDigits[i] === true) {
+           lockedCount++;
+       }
+   }
+    //remove spins
+    spins--;
+
+    //update spin counter
+    spinDisplay.textContent = spins;
+
+    //check if all digits match
+    if (lockedCount === targetNumber.length) {
+
+        //display verification message
+        casinoMessage.textContent = "Group Verified!";
+
+        //disable spin button
+        spinButton.disabled = true;
+
+            //enable return button
+            returnButton.disabled = false;
+        }
+
+            else {
+                casinoMessage.textContent = "Try Again!";
+            }
+    }
+}
+
+//spin when user click
+spinButton.addEventListener("click", spinMashine);
 
           
