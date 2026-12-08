@@ -103,7 +103,7 @@ continueButton.addEventListener("click", function() {
     selectedForm.submit();
 
 });
-
+let verifiedCount = 0;
 // check all verify groups
 for (let i = 1; i <= 3; i++) {
 
