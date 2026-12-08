@@ -14,7 +14,7 @@ const questions = [
     "36 / 6 = ?",
 ];
 
-const answers = [12, 4, 24, 7, 25, 6];
+const answers = [24, 4, 24, 7, 25, 6];
 
 // HTML Elemnets 
 const question = document.getElementById("question");
