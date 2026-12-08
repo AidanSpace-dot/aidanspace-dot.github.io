@@ -68,25 +68,32 @@ else if (currentGroup === 3) {
     slot4.style.display = "flex";
 }
 
-//display spins earned from maze
-spinDisplay.textContent = spins;
+///check if user has spins
+if (spins > 0 && targetNumber !== "") {
 
-//slot mashine
-function spinMashine() {
+    //count locked digits
+    let lockedCount = 0;
 
-    //check is user has spins
-    if (spins > 0) {
+    //go through each digit
+    for (let i = 0; i < targetNumber.length; i++) {
 
-        //Gen a random number 1-10
-        randomNumber = Math.floor(Math.random() * 10);
+        //get current slot
+        let slot = document.getElementById("slot" + (i + 1));
 
-        //gen match on last spin
-        if (spins === 1) {
-            randomNumber = targetDigit;
+        //check if digit is unlocked
+        if (lockedDigits[i] === false) {
+
+            //gen a random number 0-9
+            randomNumber = Math.floor(Math.random() * 10);
+
+            //match on last spin
+            if (spins === 1) {
+                randomNumber = Number(targetNumber[i]);
+            }
+
+            //display random number
+            slot.textContent = randomNumber;
         }
-
-        //display random number
-        slotNmber.textContent = randomNumber;
 
         //remove spins
         spins--;
