@@ -68,55 +68,6 @@ else if (currentGroup === 3) {
     slot4.style.display = "flex";
 }
 
-///check if user has spins
-if (spins > 0 && targetNumber !== "") {
+//display spins earned from maze
+spinDisplay.textContent = spins;
 
-    //count locked digits
-    let lockedCount = 0;
-
-    //go through each digit
-    for (let i = 0; i < targetNumber.length; i++) {
-
-        //get current slot
-        let slot = document.getElementById("slot" + (i + 1));
-
-        //check if digit is unlocked
-        if (lockedDigits[i] === false) {
-
-            //gen a random number 0-9
-            randomNumber = Math.floor(Math.random() * 10);
-
-            //match on last spin
-            if (spins === 1) {
-                randomNumber = Number(targetNumber[i]);
-            }
-
-            //display random number
-            slot.textContent = randomNumber;
-        }
-
-        //remove spins
-        spins--;
-
-        //update spin counter 
-        spinDisplay.textContent = spins;
-
-        //check if number is traget
-        if (randomNumber === targetDigit) {
-
-            //display verification message
-            casinoMessage.textContent = "Digit Verified";
-
-            //enable return button
-            returnButton.disabled = false;
-        }
-
-        //if number doesnt match
-        else {
-            casinoMessage.textContent = "Try Again!"
-        }
-    }
-}
-  //spin when user click
-  spinButton.addEventListener("click", spinMashine);
-  
