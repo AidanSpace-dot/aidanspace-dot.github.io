@@ -134,7 +134,7 @@ function nextQuestion() {
         localStorage.setItem("spins", spins);
 
         //save what digit is being verified
-        localStorage.setItem("curentGroup", 1);
+        localStorage.setItem("currentGroup", 1);
 
         //go to casino
         window.location.href = "Final_casino.html";
