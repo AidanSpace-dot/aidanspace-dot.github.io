@@ -96,5 +96,10 @@ function spinMashine() {
             if (spins === 1) {
                 randomNumber = Number(targetNumber[i]);
             }
+           //display random number
+           slot.textContent = randomNumber;
+           //check if digit matches
+           if (randomNumber === Number(targetNumber[i])) {
+
 
           
