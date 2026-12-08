@@ -143,21 +143,12 @@ function spinMashine() {
 spinButton.addEventListener("click", spinMashine);
 
 // return to phone page or verified page
-returnButton.addEventListener("click", function() {
-    //check if all groups are verified
-    if (currentGroup === 3 &&
-        localStorage.getItem("verified1") === "true" &&
-        localStorage.getItem("verified2") === "true" &&
-        localStorage.getItem("verified3") === "true") {
-
-        window.location.href = "Final_end.html";
-    }
-
-    else {
-        window.location.href = "Final_phone.html";
-    }
-
-});
+function returnToPhone() {
+    window.location.href = "Final_phone.html";
+    // return when click
+    returnButton.addEventListener("click", returnToPhone);
+    
+};
 
 
 
