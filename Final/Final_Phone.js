@@ -1,3 +1,15 @@
+//reset verification for new user
+if (window.location.hash === "#new") {
+
+    localStorage.removeItem("phoneNumber");
+    localStorage.removeItem("verified1");
+    localStorage.removeItem("verified2");
+    localStorage.removeItem("verified3");
+    localStorage.removeItem("spins");
+
+    window.location.replace("Final_phone.html");
+}
+
 //variables
 
 //store users number

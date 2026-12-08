@@ -142,13 +142,7 @@ function spinMashine() {
 //spin when user click
 spinButton.addEventListener("click", spinMashine);
 
-// return to phone page or verified page
-function returnToPhone() {
-    window.location.href = "Final_phone.html";
-    // return when click
-    returnButton.addEventListener("click", returnToPhone);
-    
-};
+
 
 
 
